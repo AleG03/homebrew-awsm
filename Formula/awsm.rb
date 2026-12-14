@@ -5,13 +5,13 @@
 class Awsm < Formula
   desc "CLI tool to simplify AWS profiles, credentials, and sessions"
   homepage "https://github.com/AleG03/awsm"
-  version "1.7.6"
+  version "1.8.0"
   license "BUSL-1.1"
 
   on_macos do
     on_intel do
-      url "https://github.com/AleG03/awsm/releases/download/v1.7.6/awsm_1.7.6_darwin_amd64.tar.gz"
-      sha256 "29ce91ffbb4fb47f5e6f3ceaf9209a245cc38d03026e362c47282eebf2ad4319"
+      url "https://github.com/AleG03/awsm/releases/download/v1.8.0/awsm_1.8.0_darwin_amd64.tar.gz"
+      sha256 "42671f6479977766acfddd897c18166cac4343e7a034186c680b7bc96f22f42f"
 
       def install
         bin.install "awsm"
@@ -21,8 +21,8 @@ class Awsm < Formula
       end
     end
     on_arm do
-      url "https://github.com/AleG03/awsm/releases/download/v1.7.6/awsm_1.7.6_darwin_arm64.tar.gz"
-      sha256 "6862c763141de0c09b9ed8e1d17c297c78b4f5aacaa4265b3152c3ca379eae4c"
+      url "https://github.com/AleG03/awsm/releases/download/v1.8.0/awsm_1.8.0_darwin_arm64.tar.gz"
+      sha256 "46a1f237cace2af2c8a3eab8e245f9dcaa3382669dfa05a143c836ffe48d7f0f"
 
       def install
         bin.install "awsm"
@@ -36,8 +36,8 @@ class Awsm < Formula
   on_linux do
     on_intel do
       if Hardware::CPU.is_64_bit?
-        url "https://github.com/AleG03/awsm/releases/download/v1.7.6/awsm_1.7.6_linux_amd64.tar.gz"
-        sha256 "0d1147b631e84909a3a434648d78271cf0361c7203e59b9f9eabd6611881ce65"
+        url "https://github.com/AleG03/awsm/releases/download/v1.8.0/awsm_1.8.0_linux_amd64.tar.gz"
+        sha256 "646e218509c87d6a21efe9ed6341ee3f3b74e4dc5fdec018eada3a76d0483201"
 
         def install
           bin.install "awsm"
@@ -49,8 +49,8 @@ class Awsm < Formula
     end
     on_arm do
       if Hardware::CPU.is_64_bit?
-        url "https://github.com/AleG03/awsm/releases/download/v1.7.6/awsm_1.7.6_linux_arm64.tar.gz"
-        sha256 "0619f34c020eff1e53966d1c5c7de604c0eda85b9a2f19959a1cc674704fef58"
+        url "https://github.com/AleG03/awsm/releases/download/v1.8.0/awsm_1.8.0_linux_arm64.tar.gz"
+        sha256 "32c4a5b66b64783c1b9052c9f1798d9a4f49966e41aea5bafd8edd4dee29bd21"
 
         def install
           bin.install "awsm"
